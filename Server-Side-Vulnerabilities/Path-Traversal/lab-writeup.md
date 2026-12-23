@@ -22,7 +22,7 @@ Understand and demonstrate a path traversal vulnerability in an authorised lab e
 1. Opened Burpsuite Browser
 2. Turned intercept on and entered Lab url from burp browser
 3. Explored different HTTP requests under Proxy tab
-4. Right clicked on one request and clicked send to repeator
+4. Right clicked on one request showing filename = 21.jpg and clicked send to repeator
 5. Shifted to repeator tab and under Request>Petty> Get
 6. changed Filename to ../../../etc/passwd and pressed send
 7. It then returned the response which by passed the whole directory and got me the passwd file
