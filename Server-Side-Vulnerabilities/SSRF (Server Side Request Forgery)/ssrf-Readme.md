@@ -15,4 +15,4 @@
 - Provide the server an allowlist where it should talk with rather than a bypass or blocklist.
 
 ## References and Material
-https://portswigger.net/web-security/learning-paths/server-side-vulnerabilities-apprentice/ssrf-apprentice/ssrf/ssrf-attacks-against-the-server
+[SSRF - portswigger](https://portswigger.net/web-security/learning-paths/server-side-vulnerabilities-apprentice/ssrf-apprentice/ssrf/ssrf-attacks-against-the-server)
