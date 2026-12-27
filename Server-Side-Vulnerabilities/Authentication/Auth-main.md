@@ -4,13 +4,15 @@
 
 Authentication is basically the process of verifying whether a user is actually who they claim to be. Most websites do this using a username and password. Some also have an additional security layer like 2FA (Two-Factor Authentication).
 
-While learning about authentication, I explored a few ways in which attackers can take advantage of weaknesses in login systems.
+While learning about authentication, I explored a few ways in which attackers can take advantage of weaknesses in login systems, how you can bypass it and how it should be more secured.
 
 ## What I Learned
 
 ### 1. Password-Based Attacks (Sniper Attack)
 
 I learned how password-based attacks can be performed using Burp Suite Intruder.
+
+And how it detects correct username and correct password by doing continuous login attempts.
 
 The Sniper attack uses one payload position at a time, making it useful for testing individual values in a request.
 
