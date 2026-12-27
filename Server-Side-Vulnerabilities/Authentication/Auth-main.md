@@ -74,6 +74,3 @@ Even small weaknesses in the authentication process can put user accounts at ris
 
 - [PortSwigger – Authentication](https://portswigger.net/web-security/authentication)
 
----
-
-*Learning and practising through authorised PortSwigger labs.*
