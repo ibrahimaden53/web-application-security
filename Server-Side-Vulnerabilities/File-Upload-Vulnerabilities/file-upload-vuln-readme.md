@@ -1,7 +1,7 @@
 # What i learned
-• No checks at all: The server just accepts anything and lets you run it straight from the uploads folder.
-• Weak header checks: The server only looks at the Content-Type header, which is super easy to fake in Burp Suite.
-• Hiding code inside real images: Even when the server checks the actual file contents (magic bytes), attackers can hide malicious PHP code inside the metadata/comments of a valid image (a polyglot file)
+- No checks at all: The server just accepts anything and lets you run it straight from the uploads folder.
+- Weak header checks: The server only looks at the Content-Type header, which is super easy to fake in Burp Suite.
+- Hiding code inside real images: Even when the server checks the actual file contents (magic bytes), attackers can hide malicious PHP code inside the metadata/comments of a valid image (a polyglot file)
 
 # Labs i solved
 1- Web shell upload via Content-Type restriction bypass
